@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+.env.local
+.env
+npm-debug.log*
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# build / runtime artifacts
+dev.log
+shots
+server/node_modules
+server/knowledge.gen.mjs
+server/srv.log
+server/.env

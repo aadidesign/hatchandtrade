@@ -1,0 +1,18 @@
+# Render Blueprint — deploys the standalone Hatch & Trade chatbot service.
+# In Render: New > Blueprint > point at this repo. It uses ./server as the root.
+services:
+  - type: web
+    name: hatch-trade-chatbot
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false # set this in the Render dashboard
+      - key: CORS_ORIGIN
+        sync: false # e.g. https://your-site.vercel.app
+      - key: GEMINI_MODEL
+        value: gemini-1.5-flash

@@ -1,0 +1,9 @@
+# Keep the Vercel deployment lean — these aren't needed to build the site.
+server
+scrape.mjs
+shoot.mjs
+shoot2.mjs
+scrape-data
+shots
+dev.log
+server/srv.log
